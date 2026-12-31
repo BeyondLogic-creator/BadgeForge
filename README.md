@@ -2,7 +2,7 @@ This is a website I made for practice and to improve my skills. In this website 
 
 <img width="1901" height="907" alt="ID_Generator_Home" src="https://github.com/user-attachments/assets/31cca557-5f3a-4d2f-8677-8764e0c4fc1e" />
 
-I have made Three clean, professional themed and user-friendly pages. You can check them in the [Pages]() directory
+I have made Three clean, professional themed and user-friendly pages. You can check them in the [View Website Screenshots](pages.md)
 
 The purpose of this website is basically Generating Office ID cards for employees.
 
