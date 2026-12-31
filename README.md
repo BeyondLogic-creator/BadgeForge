@@ -34,6 +34,12 @@ BadgeForge is currently an early-stage HTML and CSS front-end prototype.
 - The download functionality has not been implemented yet.
 - JavaScript and backend functionality are not included.
 
+## AI Declaration
+
+AI tools were used only to generate some of the images and visual assets used in this project.
+
+All website design, HTML, CSS, page structure, and implementation were done by me.
+
 ## About
 
 The aim of this project is to practise HTML and CSS and learn more about website design.
