@@ -1,15 +1,16 @@
-This is a website I made for practice and to improve my skills. In this website you can access various interesting and fascinating stories. One important note: I have taken AI help for images used throughout this project.
+This is a website I made for practice and to improve my skills. In this website you enter your data and it generates an ID card for you. One important note: I have taken AI help for images used throughout this project.
 
-Home_page
-I have made seven pages you can check them in the Pages directory.
+<img width="1901" height="907" alt="ID_Generator_Home" src="https://github.com/user-attachments/assets/31cca557-5f3a-4d2f-8677-8764e0c4fc1e" />
 
-The purpose of this website is basically providing a place where you will find stories and educational content to boost your knowledge.
+I have made Three clean, professional themed and user-friendly pages. You can check them in the [Pages]() directory
+
+The purpose of this website is basically Generating Office ID cards for employees.
 
 It has different pages so the navigation becomes easy and do not mess up.
 
-I still haven't learnt JS and any backend yet. So the website isn't interactive yet but. As I will learn JS and backend in future I make the website interactive and publish it as well developed tool.
+I still haven't learnt JS and any backend yet. So the website isn't interactive yet and doesn't actually generate a ID card of given information but As I will learn JS and backend in future I will make the website interactive.
 
-The website doesn't contain any real stories or content yet because, this is a practice site to improve my CSS skills.
+<img width="1901" height="912" alt="ID_Generator_ID_page" src="https://github.com/user-attachments/assets/47d300a0-6f17-4f21-925a-d8c62b69fc31" />
 
-Images
-Screenshot 2026-12-25 163007 image
+<img width="1901" height="907" alt="ID_Generator_Form" src="https://github.com/user-attachments/assets/b5438e93-e6cc-43e2-88f2-b492d9aeb17a" />
+
