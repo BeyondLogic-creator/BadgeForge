@@ -1,16 +1,41 @@
-This is a website I made for practice and to improve my skills. In this website you enter your data and it generates an ID card for you. One important note: I have taken AI help for images used throughout this project.
+# BadgeForge
 
-<img width="1901" height="907" alt="ID_Generator_Home" src="https://github.com/user-attachments/assets/31cca557-5f3a-4d2f-8677-8764e0c4fc1e" />
+BadgeForge is an easy-to-use and clean website prototype for creating office ID cards.
 
-I have made Three clean, professional themed and user-friendly pages. You can check them in the [View Website Screenshots](pages.md)
+The project focuses on providing an interface that displays an employee details form and an ID card preview.
 
-The purpose of this website is basically Generating Office ID cards for employees.
+## Features
 
-It has different pages so the navigation becomes easy and do not mess up.
+- Clean and user-friendly interface
+- Employee information form
+- Office ID card preview
+- Multiple pages with simple navigation
 
-I still haven't learnt JS and any backend yet. So the website isn't interactive yet and doesn't actually generate a ID card of given information but As I will learn JS and backend in future I will make the website interactive.
+## Built With
 
-<img width="1901" height="912" alt="ID_Generator_ID_page" src="https://github.com/user-attachments/assets/47d300a0-6f17-4f21-925a-d8c62b69fc31" />
+- HTML5
+- CSS3
 
-<img width="1901" height="907" alt="ID_Generator_Form" src="https://github.com/user-attachments/assets/b5438e93-e6cc-43e2-88f2-b492d9aeb17a" />
+## Project Structure
 
+- `Code/` – Contains the website source code.
+- `Pages/` – Contains website screenshots and previews.
+- `pages.md` – Gallery of website screenshots.
+
+## Website Screenshots
+
+Check out the [Website Screenshots](pages.md) to see the different pages of BadgeForge.
+
+## Current Limitations
+
+BadgeForge is currently an early-stage HTML and CSS front-end prototype.
+
+- Employee information is not dynamically transferred to the generated card.
+- The download functionality has not been implemented yet.
+- JavaScript and backend functionality are not included.
+
+## About
+
+The aim of this project is to practise HTML and CSS and learn more about website design.
+
+Some images used in this project are AI-generated assets.
